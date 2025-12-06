@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Dev Runner: The Deadline</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Fuente Retro -->
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="game-container">
+        <div class="ui-layer">
+            <div class="score-board">
+                <span>SCORE: <span id="score">00000</span></span>
+                <span>HI: <span id="high-score">00000</span></span>
+            </div>
+            <div id="start-screen" class="overlay">
+                <h1>DEV RUNNER</h1>
+                <p>PRESS [SPACE] or [TAP] TO DEBUG</p>
+                <p class="small">Evita Bugs, Syntax Errors y Merge Conflicts</p>
+            </div>
+            <div id="game-over-screen" class="overlay hidden">
+                <h1>CRASHED!</h1>
+                <p id="crash-reason">Reason: NullPointerException</p>
+                <p>PRESS [SPACE] TO RESTART SERVER</p>
+            </div>
+            <div id="hud" class="hidden">
+                <div id="debug-mode-indicator" class="powerup-indicator hidden">DEBUG MODE ACTIVE</div>
+            </div>
+        </div>
+        <canvas id="gameCanvas"></canvas>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
